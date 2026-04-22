@@ -3,7 +3,7 @@
 ###
 
 <div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="30" alt="c logo" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=c" height="30" alt="c logo" />&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="30" alt="c++ logo" />&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="30" alt="java logo" />&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="30" alt="php logo" />&nbsp;
@@ -17,7 +17,6 @@
   <img src="https://skillicons.dev/icons?i=ai" height="30" alt="adobeillustrator logo" />&nbsp;
   <img src="https://skillicons.dev/icons?i=ps" height="30" alt="adobephotoshop logo" />
 </div>
-###
 
 <div align="left">
   <a href="https://codeforces.com/profile/ahnafanan" target="_blank">
