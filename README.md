@@ -1,34 +1,69 @@
+<div align="center">
+
 # Ahnaf Anan
 
-**Web Developer · DevOps & Cloud Engineer in Training**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1500&color=2F81F7&center=true&vCenter=true&width=640&lines=Web+Developer;DevOps+%26+Cloud+Engineer;Competitive+Programmer" alt="Web Developer | DevOps & Cloud Engineer | Competitive Programmer" />
 
-Web developer with a strong foundation in full-stack development, now extending into DevOps and cloud engineering. I build responsive web applications with Laravel and Vue, and I am learning to containerize, automate, secure, and deploy them on AWS and Kubernetes.
+<br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahnaf-anan-78073b1b3/)
-[![Behance](https://img.shields.io/badge/Behance-1769FF?style=flat-square&logo=behance&logoColor=white)](https://www.behance.net/ahnaf_anan)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/ahnafananabir/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/ahnaf_anan_abir/)
+<a href="https://www.linkedin.com/in/ahnaf-anan-78073b1b3/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.behance.net/ahnaf_anan"><img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance" /></a>
+<a href="https://www.facebook.com/ahnafananabir/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+<a href="https://www.instagram.com/ahnaf_anan_abir/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+
+</div>
+
+---
+
+## About Me
+
+I am a web developer with years of hands-on experience building dynamic, responsive, and user-focused web applications. My front-end work with HTML, CSS, JavaScript, Vue, and Bootstrap is complemented by back-end development in PHP and Laravel, where I focus on clean architecture, fast load times, and seamless user experiences.
+
+Beyond application development, I work across the DevOps and cloud delivery lifecycle. I containerize applications with Docker, automate builds and releases with Jenkins and GitHub Actions, embed security checks such as secret scanning, SAST, and SBOM generation into pipelines, provision infrastructure on AWS using Terraform and Ansible, and deploy workloads to Kubernetes on Amazon EKS with GitOps practices.
+
+A strong problem-solving background from competitive programming shapes how I approach engineering: algorithmic thinking, efficiency, and attention to correctness.
+
+---
+
+## Competitive Programming
+
+<div align="center">
+
+<a href="https://codeforces.com/profile/ahnafanan"><img src="https://img.shields.io/badge/Codeforces-ahnafanan-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
+<a href="https://www.codechef.com/users/ahnaf01"><img src="https://img.shields.io/badge/CodeChef-ahnaf01-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" /></a>
+<a href="https://leetcode.com/u/ahnafanan/"><img src="https://img.shields.io/badge/LeetCode-ahnafanan-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+<a href="https://www.hackerrank.com/profile/ahnaf01"><img src="https://img.shields.io/badge/HackerRank-ahnaf01-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" /></a>
+
+</div>
+
+Active problem solver across multiple platforms, with a focus on data structures, algorithms, and writing efficient solutions in C, C++, and Java.
 
 ---
 
 ## Technical Skills
 
-### Web Development
+<div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,vue,php,laravel,mysql&theme=light" alt="Web development skills" />
+**Web Development**
 
-### Programming
+<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,vue,php,laravel,mysql" alt="Web development skills" />
 
-<img src="https://skillicons.dev/icons?i=c,cpp,java,py,bash&theme=light" alt="Programming languages" />
+**Programming**
 
-### DevOps & Cloud
+<img src="https://skillicons.dev/icons?i=c,cpp,java,bash" alt="Programming languages" />
 
-<img src="https://skillicons.dev/icons?i=linux,git,github,docker,kubernetes,jenkins,githubactions,terraform,ansible,aws&theme=light" alt="DevOps and cloud skills" />
+**DevOps & Cloud**
 
-| Area | Focus |
+<img src="https://skillicons.dev/icons?i=linux,git,github,docker,kubernetes,jenkins,githubactions,terraform,ansible,aws" alt="DevOps and cloud skills" />
+
+</div>
+
+<br/>
+
+| Area | Expertise |
 | :--- | :--- |
 | **Linux & Networking** | Shell, process and service management, troubleshooting, TCP/IP, DNS, HTTP/S, Bash scripting, cron |
-| **Containers** | Docker, multi-stage builds, image hardening (non-root, minimal base images), container networking and storage |
+| **Containers** | Docker, multi-stage builds, image hardening, non-root execution, container networking and storage |
 | **Supply Chain Security** | SBOM (SPDX, CycloneDX), Trivy, dependency scanning, VEX |
 | **CI/CD & DevSecOps** | Jenkins (Declarative Pipelines, Shared Libraries), GitHub Actions, Gitleaks, Semgrep, quality gates |
 | **Cloud (AWS)** | IAM, VPC, EC2, Lambda, ECS, ALB, Auto Scaling, S3, EBS, EFS, RDS, ElastiCache, CloudFront, Route 53, SNS, SES, CloudWatch, CloudTrail |
@@ -37,27 +72,22 @@ Web developer with a strong foundation in full-stack development, now extending 
 
 ---
 
-## Currently Learning
+## GitHub Activity
 
-- Observability and SRE: Prometheus, Grafana, SLIs and SLOs
-- Data engineering and MLOps fundamentals
+<div align="center">
 
----
+<img src="https://streak-stats.demolab.com?user=ahnaf00&hide_border=true" alt="GitHub streak stats" />
 
-## Competitive Programming
+<br/>
 
-[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/ahnafanan)
-[![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=flat-square&logo=codechef&logoColor=white)](https://www.codechef.com/users/ahnaf01)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/ahnafanan/)
-[![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=flat-square&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/ahnaf01)
+<img src="https://ghchart.rshah.org/2F81F7/ahnaf00" alt="GitHub contribution chart" />
+
+</div>
 
 ---
 
-## GitHub Stats
-
-<img src="https://github-readme-stats.vercel.app/api?username=ahnaf00&show_icons=true&include_all_commits=true&count_private=true&theme=default&hide_border=true" height="150" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=ahnaf00&layout=compact&langs_count=5&theme=default&hide_border=true" height="150" alt="Top languages" />
-
----
+<div align="center">
 
 Open to collaboration and opportunities in web development, DevOps, and cloud engineering.
+
+</div>
