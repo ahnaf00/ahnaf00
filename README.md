@@ -72,20 +72,6 @@ Active problem solver across multiple platforms, with a focus on data structures
 
 ---
 
-## GitHub Activity
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=ahnaf00&hide_border=true" alt="GitHub streak stats" />
-
-<br/>
-
-<img src="https://ghchart.rshah.org/2F81F7/ahnaf00" alt="GitHub contribution chart" />
-
-</div>
-
----
-
 <div align="center">
 
 Open to collaboration and opportunities in web development, DevOps, and cloud engineering.
