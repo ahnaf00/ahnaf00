@@ -17,9 +17,11 @@
 
 ## About Me
 
-I’m a **full-stack developer** with a focus on **DevOps and cloud engineering**. I build web applications with **Vue.js and Laravel**, develop mobile apps with **Flutter**, and automate deployments to **AWS and Kubernetes**.
+I’m a **full-stack developer** with a background in **DevOps and cloud engineering**. I build responsive web interfaces with **Vue.js**, design REST APIs with **Laravel**, and develop mobile applications with **Flutter**.
 
-I enjoy figuring out how software behaves under pressure. In [MediCon](https://github.com/ahnaf00/Medicon-Api), I designed the booking process so two patients can’t claim the same appointment. With [Seatly](https://github.com/ahnaf00/Seatly), I automated builds and deployments, then tested how quickly I could restore the system from backups. The [recovery drill](https://github.com/ahnaf00/Seatly#10-backup-and-recovery) took **24 minutes and 46 seconds** with no data loss.
+I provision infrastructure on **AWS** with **Terraform** and deploy containerized services to **Kubernetes**. I automate builds, tests, and security checks so each release follows a consistent process.
+
+I focus on reliability by testing edge cases, using metrics and logs to diagnose issues, and rehearsing how to restore services from backups.
 
 ---
 
@@ -40,40 +42,55 @@ I solve problems in **C, C++ and Java**, with a focus on data structures, algori
 
 ## Technical Skills
 
-<div align="center">
+<table width="100%">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <strong>Web Development</strong><br><br>
+      <img width="84%" src="https://skillicons.dev/icons?i=js,vue,bootstrap,php,laravel,mysql" alt="JavaScript, Vue.js, Bootstrap, PHP, Laravel and MySQL"><br>
+      <sub>JavaScript · Vue.js · Bootstrap · PHP · Laravel · MySQL</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <strong>Programming &amp; Mobile</strong><br><br>
+      <img width="84%" src="https://skillicons.dev/icons?i=c,cpp,java,bash,dart,flutter" alt="C, C++, Java, Bash, Dart and Flutter"><br>
+      <sub>C · C++ · Java · Bash · Dart · Flutter</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <strong>Cloud &amp; Infrastructure</strong><br><br>
+      <img width="84%" src="https://skillicons.dev/icons?i=linux,aws,docker,kubernetes,terraform,ansible" alt="Linux, AWS, Docker, Kubernetes, Terraform and Ansible"><br>
+      <sub>Linux · AWS · Docker · Kubernetes · Terraform · Ansible</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <strong>CI/CD &amp; Observability</strong><br><br>
+      <img width="84%" src="https://skillicons.dev/icons?i=git,github,jenkins,githubactions,prometheus,grafana" alt="Git, GitHub, Jenkins, GitHub Actions, Prometheus and Grafana"><br>
+      <sub>Git · GitHub · Jenkins · GitHub Actions · Prometheus · Grafana</sub>
+    </td>
+  </tr>
+</table>
 
-**Web Development**
+### Skills in Practice
 
-<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,vue,php,laravel,mysql" alt="HTML, CSS, JavaScript, Bootstrap, Vue.js, PHP, Laravel and MySQL" />
-
-**Programming & Mobile**
-
-<img src="https://skillicons.dev/icons?i=c,cpp,java,bash,dart,flutter" alt="C, C++, Java, Bash, Dart and Flutter" />
-
-**DevOps & Cloud**
-
-<img src="https://skillicons.dev/icons?i=linux,git,github,docker,kubernetes,aws,terraform,ansible" alt="Linux, Git, GitHub, Docker, Kubernetes, AWS, Terraform and Ansible" />
-
-**CI/CD & Observability**
-
-<img src="https://skillicons.dev/icons?i=jenkins,githubactions,prometheus,grafana" alt="Jenkins, GitHub Actions, Prometheus and Grafana" />
-
-</div>
-
-<br />
-
-| Area | Hands-on experience |
+| Project | What I built |
 | :--- | :--- |
-| **Web & Mobile** | Vue.js interfaces, Laravel REST APIs, MySQL, Flutter apps and video consultations · [MediCon Mobile](https://github.com/ahnaf00/Medicon-Frontend-Flutter#screenshots) |
-| **Linux & Networking** | Bash scripting, process and service management, cron, TCP/IP, DNS, HTTP and TLS troubleshooting |
-| **Containers** | Docker, multi-stage builds, image hardening, non-root containers, networking and persistent storage |
-| **CI/CD & DevSecOps** | Jenkins pipelines and shared libraries, GitHub Actions, Gitleaks, Semgrep and release checks · [Seatly pipeline](https://github.com/ahnaf00/Seatly#7-cicd-pipeline) |
-| **Supply Chain Security** | Dependency and image scanning with Trivy, SBOM generation in SPDX and CycloneDX formats, VEX |
-| **AWS** | IAM, VPC, EC2, ECS, Lambda, load balancing, Auto Scaling, S3, RDS, CloudFront, Route 53 and CloudWatch · [Iron Core Gym](https://github.com/ahnaf00/iron-core-gym-aws) |
-| **Infrastructure as Code** | Terraform modules, remote state and workspaces, Ansible configuration management |
-| **Kubernetes & GitOps** | K3s, Amazon EKS, Helm, Argo CD, Ingress, RBAC, network policies and persistent volumes |
-| **Observability** | Prometheus metrics, Grafana dashboards and alerts, Loki logs and incident simulation · [Monitoring lab](https://github.com/ahnaf00/Observability-And-Incident-Simulation) |
-| **Data Engineering** | Databricks, SQL, automated data quality checks and Power BI · [E-commerce lakehouse](https://github.com/ahnaf00/Trustworthy-E-commerce-Lakehouse-Databricks-Medallion-Pipeline) |
+| [**MediCon**](https://github.com/ahnaf00/Medicon-Frontend-Flutter#screenshots) | Connected a Flutter app to a Laravel API for appointment booking, video visits and prescriptions. |
+| [**Seatly**](https://github.com/ahnaf00/Seatly#7-cicd-pipeline) | Used Jenkins and Trivy to scan each image before deploying the same build to K3s locally and on AWS. |
+| [**Iron Core Gym**](https://github.com/ahnaf00/iron-core-gym-aws) | Deployed Vue.js and Laravel on AWS with CloudFront, a load balancer and private EC2 and RDS instances. |
+| [**Monitoring Lab**](https://github.com/ahnaf00/Observability-And-Incident-Simulation) | Collected API metrics with Prometheus and Kubernetes logs with Loki, then tested Grafana alerts. |
+| [**E-commerce Lakehouse**](https://github.com/ahnaf00/Trustworthy-E-commerce-Lakehouse-Databricks-Medallion-Pipeline) | Processed **2 million synthetic rows** in Databricks and matched revenue totals across SQL and Power BI. |
+
+<details>
+<summary><strong>More technical skills</strong></summary>
+
+- **Web development** — Responsive layouts with HTML, CSS and Bootstrap, Vue.js components, Laravel REST APIs and MySQL
+- **Linux & networking** — Bash, cron, service management and troubleshooting TCP/IP, DNS, HTTP and TLS
+- **Containers** — Multi-stage Docker builds, image hardening, non-root execution, networking and persistent storage
+- **AWS** — IAM, VPC, EC2, ECS, Lambda, Auto Scaling, S3, RDS, CloudFront, Route 53 and CloudWatch
+- **Infrastructure as code** — Terraform modules, remote state and workspaces, plus configuration management with Ansible
+- **Kubernetes & GitOps** — K3s, Amazon EKS, Helm, Argo CD, Ingress, RBAC, network policies and persistent volumes
+- **CI/CD & security** — Jenkins shared libraries, GitHub Actions, Gitleaks, Semgrep, Trivy, SBOMs in SPDX and CycloneDX formats, and VEX
+
+</details>
 
 ---
 
